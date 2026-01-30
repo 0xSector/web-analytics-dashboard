@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-visa-navy: #1A1F71;
+  --color-visa-gold: #F7B600;
+  --color-visa-blue: #1434CB;
+  --color-visa-navy-light: #2A3080;
+  --color-visa-bg: #F3F4F6;
+  --color-visa-card: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--color-visa-bg);
+  color: #1f2937;
+}
